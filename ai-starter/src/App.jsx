@@ -171,9 +171,9 @@ function App() {
             contact op.
           </p>
           <div className="contact-grid">
-            <a className="contact-item" href="mailto:lindsayvanhecke@gmail.com">
+            <a className="contact-item" href="mailto:info@lindsayvanhecke.com">
               <span className="contact-label">E-mail</span>
-              <span>lindsayvanhecke@gmail.com</span>
+              <span>info@lindsayvanhecke.com</span>
             </a>
             <a className="contact-item" href="tel:+32486668754">
               <span className="contact-label">Telefoon</span>
