@@ -167,17 +167,12 @@ function App() {
         <section id="contact" className="section contact">
           <h2>Contact</h2>
           <p className="section-intro">
-            Heb je vragen of wil je een onderzoek aanvragen? Neem gerust
-            contact op.
+            Wil je een onderzoek aanvragen? Neem gerust contact op.
           </p>
           <div className="contact-grid">
             <a className="contact-item" href="mailto:info@lindsayvanhecke.com">
               <span className="contact-label">E-mail</span>
               <span>info@lindsayvanhecke.com</span>
-            </a>
-            <a className="contact-item" href="tel:+32486668754">
-              <span className="contact-label">Telefoon</span>
-              <span>0486 66 87 54</span>
             </a>
             <div className="contact-item">
               <span className="contact-label">Praktijk</span>
